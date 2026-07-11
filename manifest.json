@@ -1,0 +1,33 @@
+{
+  "name": "اتاق فرمان — ماتریس آیزنهاور",
+  "short_name": "اتاق فرمان",
+  "description": "مدیریت وظایف روزانه بر اساس ماتریس آیزنهاور، با تشخیص خودکار اولویت به کمک هوش مصنوعی.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
